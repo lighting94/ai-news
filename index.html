@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🦅 AI 日报 · 归档</title>
+<style>
+  :root {
+    --bg: #fafaf9; --card-bg: #fff; --text: #1c1917;
+    --text-secondary: #57534e; --border: #e7e5e4; --link: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1c1917; --card-bg: #292524; --text: #fafaf9; --text-secondary: #a8a29e; --border: #44403c; --link: #60a5fa; }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); max-width: 700px; margin: 0 auto; padding: 20px; }
+  header { text-align: center; padding: 40px 20px 30px; border-bottom: 2px solid var(--border); margin-bottom: 30px; }
+  header h1 { font-size: 2em; }
+  header p { color: var(--text-secondary); margin-top: 8px; }
+  .day-list { display: flex; flex-direction: column; gap: 10px; }
+  .day-item { background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; text-decoration: none; color: var(--text); transition: box-shadow 0.15s; }
+  .day-item:hover { box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+  .day-item .date { font-weight: 600; font-size: 1.1em; }
+  .day-item .stats { color: var(--text-secondary); font-size: 0.9em; }
+  .day-item .arrow { color: var(--text-secondary); font-size: 1.2em; }
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--text-secondary); font-size: 0.8em; text-align: center; }
+  footer a { color: var(--link); }
+</style>
+</head>
+<body>
+<header>
+  <h1>🦅 AI 日报归档</h1>
+  <p>每天 9:00 更新 · 覆盖全球 AI 领域重点新闻</p>
+  <p style="font-size:0.85em;margin-top:10px">🔴 能用的 · 🟡 在追的 · 🟢 要知道的</p>
+</header>
+
+<div class="day-list">
+  <!-- DAILY_ITEMS -->
+  <a href="2026-05-13.html" class="day-item">
+    <span class="date">📅 2026-05-13 周三</span>
+    <span class="stats">P0:2 · P1:5 · P2:3</span>
+    <span class="arrow">→</span>
+  </a>
+</div>
+
+<footer>
+  <p>Powered by <a href="https://github.com/lighting94/ai-news" target="_blank">GitHub Pages</a> · 自动生成</p>
+</footer>
+</body>
+</html>
